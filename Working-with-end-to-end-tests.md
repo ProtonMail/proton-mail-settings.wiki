@@ -3,12 +3,12 @@ Most of the tests are using predefined list of accounts that's available in `acc
 
 ```
 {
-   "Free" : {
+   "free" : {
         "username": "",
         "password": "",
         "comment": "Basic free account."
     },
-    "Free_twoFactor_twoPasswordMode": {
+    "free_twoFactor_twoPasswordMode": {
         "username": "",
         "password": "",
         "OTP": "",
