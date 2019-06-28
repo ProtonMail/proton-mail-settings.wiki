@@ -3,12 +3,12 @@ Most of the tests are using predefined list of accounts that's available in `acc
 
 ```
 {
-   "user1" : {
+   "Free" : {
         "username": "",
         "password": "",
         "comment": "Basic free account."
     },
-    "user2": {
+    "Free_twoFactor_twoPasswordMode": {
         "username": "",
         "password": "",
         "OTP": "",
@@ -17,6 +17,7 @@ Most of the tests are using predefined list of accounts that's available in `acc
     }
 }
 ```
+Each account starts with the name of the plan(free, visionary, etc) followed by list of features unique that account.
 
 ## Running tests
 There are 2 ways to run the tests: the command line and the cypress test runner.
